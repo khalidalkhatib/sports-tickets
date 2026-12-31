@@ -1,0 +1,25 @@
+id,season,date,amount,batch,source,received_by
+pay25-01,2025-26,2025-10-25,2000,p25-1,Old sheet,Beshr
+pay25-02,2025-26,2025-11-05,1530,p25-1,Old sheet,Beshr
+pay25-03,2025-26,2025-11-09,1400,p25-1,Old sheet,Beshr
+pay25-04,2025-26,2025-11-23,981,p25-1,Old sheet,Beshr
+pay25-05,2025-26,2025-11-27,1665,p25-1,Old sheet,Beshr
+pay25-06,2025-26,2025-12-05,270,p25-2,Old sheet,Beshr
+pay25-07,2025-26,2026-01-09,1620,p25-2,Old sheet,Beshr
+pay26-1030,2026-27,2026-10-30,3000,p26-1,Zelle,Beshr
+pay26-1108,2026-27,2026-11-08,870,p26-2,Zelle (4 seats + parking),Beshr
+pay26-1109a,2026-27,2026-11-09,850,p26-2,Zelle,Beshr
+pay26-1109b,2026-27,2026-11-09,850,p26-2,Zelle,Beshr
+pay26-1130b,2026-27,2026-11-22,1550,p26-2,Direct sale (Celtics seats 3-4),Beshr
+pay26-K74048852,2026-27,2026-11-24,1123.2,p26-2,Ticketmaster K74048852,Khalid
+pay26-K74059611,2026-27,2026-11-24,108,p26-2,Ticketmaster K74059611,Khalid
+pay26-K74408248,2026-27,2026-12-04,1305,p26-2,Ticketmaster K74408248,Khalid
+pay26-1210p,2026-27,2026-12-10,110,p26-4,Direct sale (Blazers 2 parking),Beshr
+pay26-K74483251,2026-27,2026-12-11,2880,p26-3,Ticketmaster K74483251,Khalid
+pay26-K74498293,2026-27,2026-12-11,126,p26-3,Ticketmaster K74498293,Khalid
+pay26-1219a,2026-27,2026-12-14,1400,p26-4,Direct sale (Bulls 2 seats),Beshr
+pay26-1219b,2026-27,2026-12-17,1000,p26-4,Direct sale (Bulls 2 seats),Beshr
+pay26-1219c,2026-27,2026-12-19,60,p26-4,Direct sale (Bulls parking),Beshr
+pay27-0304a,2026-27,2026-12-20,1700,p26-3,Direct sale (Knicks 2 seats + parking),Beshr
+pay27-0108,2026-27,2026-12-23,2800,p26-5,Venmo (Suns 4 seats + parking),Beshr
+pay27-K75042824,2026-27,2026-12-31,9720,p26-3,Ticketmaster K75042824 (76ers),Khalid

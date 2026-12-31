@@ -1,0 +1,34 @@
+id,season,game,sell_date,qty,kind,price,note
+s25-01,2025-26,OKC 10/27,2025-10-25,4,seats,2000,
+s25-02,2025-26,Clippers 11/14,2025-10-26,2,seats,1440,
+s25-03,2025-26,OKC 10/27,2025-10-26,2,parking,90,
+s25-04,2025-26,Bucks 11/10,2025-11-09,4,seats,1400,
+s25-05,2025-26,Bucks 11/10,2025-11-09,2,parking,81,
+s25-06,2025-26,Clippers 11/14,2025-11-12,2,seats,810,
+s25-07,2025-26,Clippers 11/14,2025-11-14,2,parking,90,
+s25-08,2025-26,Knicks 11/19,2025-11-18,2,seats,855,
+s25-09,2025-26,Knicks 11/19,2025-11-19,2,seats,720,
+s25-10,2025-26,Knicks 11/19,2025-11-19,2,parking,90,
+s25-11,2025-26,Ottawa 11/30,2025-11-29,2,seats,270,
+s25-12,2025-26,Lightning 1/16,2026-01-05,4,seats,1620,
+s26-1030,2026-27,Rockets 10/30,2026-10-30,4,seats,3000,"Sold for $3,000 (assumed 4 seats, Zelle to Beshr)"
+s26-1108a,2026-27,Nets 11/8,2026-11-08,4,seats,850,"4 seats, $850 total (Zelle to Beshr)"
+s26-1108b,2026-27,Nets 11/8,2026-11-08,1,parking,20,"1 parking, $20 (Zelle to Beshr)"
+s26-1109a,2026-27,Pacers 11/9,2026-11-09,2,seats,850,"2 seats, $850 total (sale date assumed game day, Zelle to Beshr)"
+s26-1109b,2026-27,Pacers 11/9,2026-11-09,2,seats,850,"Last 2 seats: $2,570 Nets+Pacers total minus $870 Nets and $850 first Pacers pair"
+s26-K74048852,2026-27,Warriors 11/18,2026-11-17,2,seats,1123.2,"Ticketmaster K74048852, Sec 107 Row DD 3-4"
+s26-K74059611,2026-27,Warriors 11/18,2026-11-18,2,parking,108,"Ticketmaster K74059611, ORANGE F1 48-49"
+s26-1130b,2026-27,Celtics 11/30,2026-11-22,2,seats,1550,"Seats 3-4, sold directly by Beshr"
+s26-K74408248,2026-27,Celtics 11/30,2026-11-30,2,seats,1305,"Ticketmaster K74408248, Sec 107 Row DD 1-2"
+s26-K74483251,2026-27,Spurs 12/4,2026-12-03,4,seats,2880,"Ticketmaster K74483251, Sec 107 Row DD 1-4"
+s26-K74498293,2026-27,Spurs 12/4,2026-12-03,2,parking,126,"Ticketmaster K74498293, ORANGE F1 48-49"
+s26-1210,2026-27,Blazers 12/10,2026-12-10,4,seats,0,"Attended ourselves, no sale"
+s26-1210p,2026-27,Blazers 12/10,2026-12-10,2,parking,110,"2 parking, $110 total"
+s26-1219a,2026-27,Bulls 12/19,2026-12-14,2,seats,1400,Sold by Beshr the Monday before
+s26-1219b,2026-27,Bulls 12/19,2026-12-17,2,seats,1000,Sold by Beshr the Thursday before (date approximate)
+s26-1219c,2026-27,Bulls 12/19,2026-12-19,1,parking,60,Sold by Beshr (date approximate)
+s27-0304a,2026-27,Knicks 3/4,2026-12-20,2,seats,1700,"2 seats + parking, $1,700 together"
+s27-0304b,2026-27,Knicks 3/4,2026-12-20,1,parking,0,"Included in the $1,700 seat sale"
+s27-K75042824,2026-27,76ers 2/15,2026-12-22,4,seats,9720,"Ticketmaster K75042824, Sec 107 Row DD 1-4. Payout expected within ~7 days after the 2/15 game."
+s27-0108a,2026-27,Suns 1/8,2026-12-23,4,seats,2800,"4 seats + 1 parking, $2,800 together, Venmo to Beshr"
+s27-0108b,2026-27,Suns 1/8,2026-12-23,1,parking,0,"Included in the $2,800 sale"
