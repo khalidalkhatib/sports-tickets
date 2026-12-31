@@ -1,0 +1,10 @@
+id,season,date,amount,from,to,note
+t25-01,2025-26,2025-11-09,215,Beshr,Khalid,
+t25-02,2025-26,2025-11-23,490.5,Beshr,Khalid,
+t25-03,2025-26,2025-11-27,832.5,Beshr,Khalid,
+t25-04,2025-26,2026-01-09,445,Beshr,Khalid,
+t26-01,2026-27,2026-10-30,500,Beshr,Khalid,Rockets profit half (Chase statement)
+t26-02,2026-27,2026-11-24,1231.2,Khalid,Beshr,Forwarded Ticketmaster Warriors payout (Chase statement)
+t26-03,2026-27,2026-12-07,1190,Khalid,Beshr,"Forwarded $1,190 of the $1,305 Celtics payout; kept $115 as a Batch 2 profit half that turned out not to exist (unsold Warriors seats)"
+t26-04,2026-27,2026-12-14,3006,Khalid,Beshr,Forwarded Ticketmaster Spurs payout (Chase)
+t26-05,2026-27,2026-12-31,9080.9,Khalid,Beshr,"76ers payout forwarded, minus Khalid's $639.10 (Chase, pending)"
